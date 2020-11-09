@@ -16,7 +16,9 @@
 |`updated_at`         |datetime        | not null                  |
 
 > index on `username, unique: true`
+>
 > index on `email, unique: true`
+>
 > index on `session_token, unique: true`
 
 ***
@@ -31,6 +33,7 @@
 |`updated_at`         |datetime        | not null                      |
 
 > index on `user_id`
+>
 > `user_id` references `users`
 
 ***
@@ -45,4 +48,5 @@
 |`updated_at`         |datetime        | not null                      |
 
 > index on `user_id`
+>
 > `list_id` references `lists`
