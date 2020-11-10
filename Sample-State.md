@@ -10,7 +10,7 @@
        username: "MiuMiu the best"
       }
   },
-  list: {
+  lists: {
    1: {
        id: 1,
        title: "code"
