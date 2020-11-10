@@ -4,19 +4,19 @@
   users: {
    1: { 
        id: 1,
-       first_name: "MiuMiu"
-       last_name: "Lin"
-       email: "miumiulin@gmail.com"
+       first_name: "MiuMiu",
+       last_name: "Lin",
+       email: "miumiulin@gmail.com",
        username: "MiuMiu the best"
       }
   },
   list: {
    1: {
-       id: 1
+       id: 1,
        title: "code"
       },
    2: {
-       id: 2
+       id: 2,
        title: "life"
       }
   },
