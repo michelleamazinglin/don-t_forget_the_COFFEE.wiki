@@ -44,6 +44,7 @@
 |`id`                 |integer         | not null, primary key         |
 |`list_id`            |integer         | not null, foreign_key, index  |
 |`body`               |string          | not null                      |
+|`completed`          |boolean         | not null                      |
 |`created_at`         |datetime        | not null                      |
 |`updated_at`         |datetime        | not null                      |
 
