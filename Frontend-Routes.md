@@ -1,11 +1,11 @@
 ## Frontend Routes
 * `/`
-> * `splash`
+  * `splash`
 * `/login`
-> * `SessionForm`
+  * `SessionForm`
 * `/signup`
-> * `SessionForm`
+  * `SessionForm`
 * `/lists/:listId`
-> * `ListShow`
+  * `ListShow`
 * `/task/:taskId`
-> * `taskShow`
+  * `taskShow`
