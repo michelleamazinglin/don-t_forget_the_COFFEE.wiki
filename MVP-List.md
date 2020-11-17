@@ -5,13 +5,15 @@ Don't forget the COFFEE is a powerful todo app. Users can create Lists and add t
 ***
 
 **1. HOSTING ON HEROKU**
+> 
+> Timeline: 0.5 day
 
   
 **2. NEW ACCOUNT CREATION, LOGIN, AND DEMO LOGIN**
 > * Users can sign up, sign in, and log out
 > * Users can use demo button to log in to see all features
 > 
-> Timeline: 2 day
+> Timeline: 2.5 day
 
   
 **3. LISTS**
